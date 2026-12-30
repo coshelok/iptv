@@ -1,0 +1,127 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="ChannelOne.ru" tvg-chno="1" group-title="Федеральные",Первый канал (576p)
+http://45.153.24.78/1TV/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-chno="2" group-title="Федеральные",Россия 1 (Чебоксары) (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/cheboksar/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Match.ru" tvg-chno="3" group-title="Федеральные",Матч ТВ
+#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+https://streaming.televizor-24-tochka.ru/live/6.m3u8
+#EXTINF:-1 tvg-id="NTV.ru" tvg-chno="4" group-title="Федеральные",НТВ (1080p)
+https://cdn-dvr.ntv.ru/ntv0_hd/index.m3u8
+#EXTINF:-1 tvg-id="Channel5.ru" tvg-chno="5" group-title="Федеральные",Пятый канал
+#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+https://streaming.televizor-24-tochka.ru/live/8.m3u8
+#EXTINF:-1 tvg-id="RussiaK.ru" tvg-chno="6" group-title="Федеральные",Россия К (1080p)
+https://stream.smotrim.ru/hls2/russia_k/playlist_5.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-chno="7" group-title="Федеральные",Россия 24 (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8
+#EXTINF:-1 tvg-id="Carousel.ru" tvg-chno="8" group-title="Федеральные",Карусель (1080p)
+https://stream.russian-tv.com/stream?channel=karusel
+#EXTINF:-1 tvg-id="OTR.ru" tvg-chno="9" group-title="Федеральные",ОТР
+#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+https://streaming.televizor-24-tochka.ru/live/12.m3u8
+#EXTINF:-1 tvg-id="TVCentr.ru" tvg-chno="10" group-title="Федеральные",ТВ Центр (576p)
+https://stitch.teletarget.ru/vintera/tvcsd/index.m3u8
+#EXTINF:-1 tvg-id="RENTV.ru" tvg-chno="11" group-title="Федеральные",РЕН ТВ (576p)
+http://185.23.80.23:8080/REN/index.m3u8
+#EXTINF:-1 tvg-id="Spas.ru" tvg-chno="12" group-title="Федеральные",Спас (576p)
+https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
+#EXTINF:-1 tvg-id="STS.ru" tvg-chno="13" group-title="Федеральные",СТС (576p)
+http://tshift-1.telecoma.tv/sts/index.m3u8
+#EXTINF:-1 tvg-id="Domashniy.ru" tvg-chno="14" group-title="Федеральные",Домашний
+http://ott-cdn.ucom.am/s88/index.m3u8
+#EXTINF:-1 tvg-id="TV3.ru" tvg-chno="15" group-title="Федеральные",ТВ-3 (576p)
+http://176.118.197.101/TB3/index.m3u8
+#EXTINF:-1 tvg-id="Friday.ru" tvg-chno="16" group-title="Федеральные",Пятница! (576p)
+https://vod.tuva.ru/friday/index.m3u8
+#EXTINF:-1 tvg-id="Zvezda.ru" tvg-chno="17" group-title="Федеральные",Звезда (1080p)
+https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
+#EXTINF:-1 tvg-id="Mir.ru" tvg-chno="18" group-title="Федеральные",Мир (1080p)
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
+#EXTINF:-1 tvg-id="TNT.ru" tvg-chno="19" group-title="Федеральные",ТНТ (576p)
+https://streaming.thestream.cyou/live/38-req_offset_28000000-req_window_0k_v5.m3u8
+#EXTINF:-1 tvg-id="MuzTV.ru" tvg-chno="20" group-title="Федеральные",Муз-ТВ (576p)
+http://185.121.1.163:8083/MUZTV/index.m3u8
+#EXTINF:-1 tvg-id="RBKTV.ru" tvg-chno="21" group-title="Новости",РБК (1080p)
+http://online-video.rbc.ru/online2/rbctv.m3u8
+#EXTINF:-1 tvg-id="Izvestia.ru" tvg-chno="22" group-title="Новости",Известия (1080p)
+http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
+#EXTINF:-1 tvg-id="Mir24.ru" tvg-chno="23" group-title="Новости",Мир 24 (1080p)
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
+#EXTINF:-1 tvg-id="Moskva24.ru" tvg-chno="24" group-title="Новости",Москва 24 (1080p)
+https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58
+#EXTINF:-1 tvg-id="360.ru" tvg-chno="25" group-title="Новости",360° (1080p)
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="2x2.ru" tvg-chno="26" group-title="Развлекательные",2x2 (576p)
+http://185.23.80.23:8080/2x2/index.m3u8
+#EXTINF:-1 tvg-id="Solnce.ru" tvg-chno="27" group-title="Развлекательные",Солнце (576p)
+http://217.114.191.150/Solnce/index.m3u8
+#EXTINF:-1 tvg-id="Subbota.ru" tvg-chno="28" group-title="Развлекательные",Суббота! (1080p)
+https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https
+#EXTINF:-1 tvg-id="U.ru" tvg-chno="29" group-title="Развлекательные",Ю (720p)
+https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https
+#EXTINF:-1 tvg-id="TNT4.ru" tvg-chno="30" group-title="Развлекательные",ТНТ4 (576p)
+http://176.118.197.101/TNT4/index.m3u8
+#EXTINF:-1 tvg-id="KVNTV.ru" tvg-chno="31" group-title="Развлекательные",КВН ТВ (576p)
+https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-id="TLC.ru" tvg-chno="32" group-title="Развлекательные",TLC (1080p)
+http://217.113.17.129/Tlc/index.m3u8
+#EXTINF:-1 tvg-id="Telecafe.ru" tvg-chno="33" group-title="Развлекательные",Телекафе (576p)
+http://88.212.15.50/live/test_telecafe_tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Okhotairybalka.ru" tvg-chno="34" group-title="Познавательные и хобби",Охота и рыбалка (576p)
+http://185.121.1.163:8083/OhotaRybalka/index.m3u8
+#EXTINF:-1 tvg-id="Muzhskoy.ru" tvg-chno="35" group-title="Познавательные и хобби",Мужской (1080p)
+https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
+#EXTINF:-1 tvg-id="Nauka.ru" tvg-chno="36" group-title="Познавательные и хобби",Наука (576p)
+https://vod.tuva.ru/nauka2/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.ru" tvg-chno="37" group-title="Познавательные и хобби",Discovery Channel (1080p)
+http://217.113.17.129/Discovery/index.m3u8
+#EXTINF:-1 tvg-id="T24.ru" tvg-chno="38" group-title="Познавательные и хобби",Т24 (576p)
+http://178.134.1.158:8081/t24/index.m3u8
+#EXTINF:-1 tvg-id="Doctor.ru" tvg-chno="39" group-title="Познавательные и хобби",Доктор (576p)
+http://178.134.1.158:8081/doktor/index.m3u8
+#EXTINF:-1 tvg-id="UnknownRussia.ru" tvg-chno="40" group-title="Познавательные и хобби",Неизвестная Россия (1080p)
+https://cdn.ntv.ru/unknown_russia/playlist.m3u8
+#EXTINF:-1 tvg-id="ZagorodnayaZhizn.ru" tvg-chno="41" group-title="Познавательные и хобби",Загородная жизнь (576p)
+http://185.57.68.33/40/index.m3u8
+#EXTINF:-1 tvg-id="BigAsia.ru" tvg-chno="42" group-title="Познавательные и хобби",Большая Азия (720p)
+https://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="RTDocumentary.ru" tvg-chno="43" group-title="Познавательные и хобби",RT Док (1080p)
+https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
+#EXTINF:-1 tvg-id="Domkino.ru" tvg-chno="44" group-title="Кино и сериалы",Дом кино (576p)
+http://185.121.1.163:8083/DomKino/index.m3u8
+#EXTINF:-1 tvg-id="MosfilmGoldCollection.ru" tvg-chno="45" group-title="Кино и сериалы",Мосфильм. Золотая коллекция (576p)
+http://185.121.1.163:8083/Mosfilm/index.m3u8
+#EXTINF:-1 tvg-id="KinoTV.ru" tvg-chno="46" group-title="Кино и сериалы",Кино ТВ (576p)
+http://185.121.1.163:8083/KinoTV/index.m3u8
+#EXTINF:-1 tvg-id="Kinomix.ru" tvg-chno="47" group-title="Кино и сериалы",Киномикс (576p)
+http://185.121.1.163:8083/Kinomiks/index.m3u8
+#EXTINF:-1 tvg-id="Kinopremyera.ru" tvg-chno="48" group-title="Кино и сериалы",Кинопремьера (1080p)
+http://185.121.1.163:8083/Kinopremyera/index.m3u8
+#EXTINF:-1 tvg-id="Kinoseriya.ru" tvg-chno="49" group-title="Кино и сериалы",Киносерия (576p)
+https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-id="Russkiyroman.ru" tvg-chno="50" group-title="Кино и сериалы",Русский роман (576p)
+https://vod.tuva.ru/rusroman/index.m3u8
+#EXTINF:-1 tvg-id="NasheNovoeKino.ru" tvg-chno="51" group-title="Кино и сериалы",Наше новое кино (576p)
+http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
+#EXTINF:-1 tvg-id="NST.ru" tvg-chno="52" group-title="Кино и сериалы",НСТ (576p)
+https://vod.tuva.ru/nst/index.m3u8
+#EXTINF:-1 tvg-id="NTVSeries.ru" tvg-chno="53" group-title="Кино и сериалы",НТВ Сериал (576p)
+https://cdn.ntv.ru/th_serial/playlist.m3u8
+#EXTINF:-1 tvg-id="MatchPremier.ru" tvg-chno="54" group-title="Спорт",Матч! Премьер (576p)
+http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
+#EXTINF:-1 tvg-id="KHL.ru" tvg-chno="55" group-title="Спорт",КХЛ (576p)
+http://176.118.197.101/KHL/index.m3u8
+#EXTINF:-1 tvg-id="MMATVcom.ru" tvg-chno="56" group-title="Спорт",MMA-TV.com (1080p)
+https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
+#EXTINF:-1 tvg-id="RUTV.ru" tvg-chno="57" group-title="Музыка",RU.TV (1080p)
+https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
+#EXTINF:-1 tvg-id="BRIDGE.ru" tvg-chno="58" group-title="Музыка",Bridge TV (576p)
+http://178.134.1.158:8081/BRIDGE/index.m3u8
+#EXTINF:-1 tvg-id="ShansonTV.ru" tvg-chno="59" group-title="Музыка",Шансон ТВ (576p)
+http://catchup.videoline.ru/shanson/index.m3u8
+#EXTINF:-1 tvg-id="RadostMoya.ru" tvg-chno="60" group-title="Детские",Радость моя (576p)
+https://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
